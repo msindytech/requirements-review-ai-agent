@@ -1,0 +1,11 @@
+# Sample requirements for a smart home thermostat (made up for this demo).
+REQ-001: The system shall respond to user commands quickly.
+REQ-002: The thermostat shall maintain room temperature within 1 degree F of the setpoint.
+REQ-003: The mobile app should be user-friendly.
+REQ-004: The system shall log temperature data and shall send alerts to the user.
+REQ-005: The device shall operate for TBD hours on battery backup.
+REQ-006: The system shall update its firmware as needed.
+REQ-007: The thermostat shall display the current temperature within 2 seconds of power-on.
+REQ-008: Users can schedule heating and cooling for each day of the week.
+REQ-009: The system shall not lose user settings during a power outage.
+REQ-010: The device shall be reliable.
