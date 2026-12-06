@@ -102,4 +102,4 @@ python requirements_agent.py --rules-only         # rule checks only, no API key
 
 ## About me
 
-Systems engineer with 10+ years in engineering, now building applied AI tools in Python. [LinkedIn](https://www.linkedin.com/in/your-handle)
+Systems engineer with 10+ years in engineering, now building applied AI tools in Python. [LinkedIn](https://www.linkedin.com/in/indiahuguely)
