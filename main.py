@@ -5,7 +5,8 @@ from langchain_anthropic import ChatAnthropic
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import PydanticOutputParser
 from langchain_classic.agents import create_tool_calling_agent, AgentExecutor 
-from langchain_core.tools import Tool
+from langchain_core.tools import tool
+from tools import search_tool, wiki_tool, save_tool
 
 load_dotenv()  # Load environment variables from .env file
 
@@ -39,11 +40,11 @@ prompt = ChatPromptTemplate.from_messages(
      ]
 ).partial(format_instructions=parser.get_format_instructions()) 
 
-tools = [search_tool]
+tools = [search_tool, wiki_tool, save_tool]
 agent = create_tool_calling_agent(llm=llm, tools=tools, prompt=prompt) 
 
 agent_executor = AgentExecutor(agent=agent, tools=tools, verbose=True)
-query = input("What can I help you with?")
+query = input("What can I help you with? ")
 raw_response = agent_executor.invoke({"query": query})   
 
 #print(raw_response)
